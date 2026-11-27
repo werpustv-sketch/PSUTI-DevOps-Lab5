@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вариант 14: Бронирование событий</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Управление бронированиями</h1>
+        
+        <div class="card">
+            <h2>Новое событие</h2>
+            <input type="text" id="eventName" placeholder="Название события">
+            <button onclick="createBooking()">Забронировать</button>
+        </div>
+
+        <div class="card">
+            <h2>Мои бронирования</h2>
+            <button onclick="loadBookings()" style="background-color: #2196F3;">Обновить список</button>
+            <ul id="bookingsList"></ul>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
