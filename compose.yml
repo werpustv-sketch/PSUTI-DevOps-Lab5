@@ -14,7 +14,7 @@ services:
       retries: 5
 
   backend:
-    build: ./kazan-events
+    image: ghcr.io/nelkor/kazan-events:latest
     ports:
       - "8080:8080"
     depends_on:
